@@ -17,16 +17,16 @@ Ever been bored? Been in the mood to do something but don't know what to do? Wel
 
 # Project Parameters
 * Constraints
-* Project duration
-* Alpha due
-* Engine
-* Target Platforms
-* Primary Programming Language
-* Teams Size
-* Project Methodology
-* Budget
-* Software Supported
-* Target Audience
+* Project duration: 24.02.2022 - 09.03.2022
+* Alpha due: 09.03.2022
+* Engine: Unity
+* Target Platforms: 
+* Primary Programming Language: 
+* Teams Size: 
+* Project Methodology: 
+* Budget: 
+* Software Supported: 
+* Target Audience: 
 
 # Gameplay Overview
 * Core Functionality/Mechanisms 
