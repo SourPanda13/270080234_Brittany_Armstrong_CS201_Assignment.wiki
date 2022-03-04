@@ -9,6 +9,7 @@ Welcome to the 270080234_Brittany_Armstrong_CS201_Assignment_1_Proposal wiki!
 * ## Mission Statement
 Make a fun goal driven yet relaxing game for all ages that allows you to pass the time mindlessly.
 * ## High Concept
+Ever been bored? Been in the mood to do something but don't know what to do? Well this application is perfect for you! Given that most people have a short attention span, we would use that to our advantage and give these people an escape from their reality by providing a simple but effective way to distract them through addictive gameplay. 
 * ## Unique Selling Point
 
 # Project Parameters
