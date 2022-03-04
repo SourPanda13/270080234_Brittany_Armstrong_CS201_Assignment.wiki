@@ -2,7 +2,9 @@ Welcome to the 270080234_Brittany_Armstrong_CS201_Assignment_1_Proposal wiki!
 
 # Cover Page & Table of Contents
 * ## Project Name
+### Tree Tops
 * ## Developers Name
+### Brittany Armstrong
 * ## Reference Cover Image 
 
 # Executive Summary
@@ -11,12 +13,13 @@ Make a fun goal driven yet relaxing game for all ages that allows you to pass th
 * ## High Concept
 Ever been bored? Been in the mood to do something but don't know what to do? Well this application is perfect for you! Given that most people have a short attention span, we use that to our advantage and give these people an escape from their reality by providing a simple but effective way to distract them through addictive gameplay. 
 * ## Unique Selling Point
-* Short list of some of your favourite features from this title 
 * Collecting acorns
 * Avoiding/dodging obstacles
 * Reaching the end goal
 * Short description of your target audience
+* The main target demographic would be young children
 * Anything you can describe briefly that sets it apart from other games
+* First of its kind using this theme and style
 
 # Project Parameters
 * Constraints
