@@ -11,6 +11,9 @@ Make a fun goal driven yet relaxing game for all ages that allows you to pass th
 * ## High Concept
 Ever been bored? Been in the mood to do something but don't know what to do? Well this application is perfect for you! Given that most people have a short attention span, we would use that to our advantage and give these people an escape from their reality by providing a simple but effective way to distract them through addictive gameplay. 
 * ## Unique Selling Point
+* Short list of some of your favourite features from this title 
+* Short description of your target audience
+* Anything you can describe briefly that sets it apart from other games
 
 # Project Parameters
 * Constraints
