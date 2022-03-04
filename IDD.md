@@ -30,8 +30,8 @@ Ever been bored? Been in the mood to do something but don't know what to do? Wel
 * Engine: Unity
 * Target Platforms: 
 > Platform: Windows 7 or later
-> RAM: 1GB
-> CPU: Intel Core i3
+>>  RAM: 1GB
+>>> CPU: Intel Core i3
 > GPU: Nvidia GeForce GTX 260
 * Primary Programming Language: 
 * Teams Size: 
