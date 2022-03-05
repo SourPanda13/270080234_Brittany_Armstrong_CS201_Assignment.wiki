@@ -48,14 +48,19 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 * Target Audience: This game was created with the intention of teaching the younger generations about deforestation through the point of view of a squirrel. Its a fun way to have them learn about a difficult topic. I also chose to target this demographic as they have short attention spans, therefore using easy gameplay and quick levels allows me to keep them involved all while they learn. 
 
 # Gameplay Overview
-* Core Functionality/Mechanisms 
-> * > Feature Name
-> * > * > Short description about what the mechanism does 
+* Left Arrow
+This will allow players to move left when pressed
+* Right Arrow
+This will allow players to move right when pressed
+* 3 Lives
+The player begins each round with 3 lives. They will lose a life if the run into a branch or bird. If the player loses all 3 lives and doesn't complete the level they fail and must restart the level.
+* Time Limit
+
 
 # UI
-![Tree Tops UI](https://user-images.githubusercontent.com/84743361/156870469-55cd5e84-cbc5-4823-87d3-b0c88565db20.png)
+![Tree Tops UI](https://user-images.githubusercontent.com/84743361/156874719-aecc7984-cd59-46fc-aa9e-2cce58f0fd62.png)
 
-I created 4 wireframes, each representing a crucial page of the game. I wanted to make the UI minimalistic with most concentration going towards the gameplay. I have placed relevant information in areas that are commonly used, such as having the lives count on the top left of the screen. 
+I created wireframes, each representing crucial pages of the game. I wanted to make the UI minimalistic with most concentration going towards the gameplay. I have placed relevant information in areas that are commonly used, such as having the lives count on the top left of the screen. 
 
 ### Tree Tops Main Menu
 
@@ -80,3 +85,10 @@ I focused on making this screen as simple as possible as I wanted the main focus
 ![Tree Tops - HUD Paused](https://user-images.githubusercontent.com/84743361/156872385-7536bce2-7ea3-4064-93b9-4b4e2628d995.png)
 
 I once again opted for a pop up menu for the paused screen. The screen allows the player to continue, restart the level, and lastly exit the level. I decided to go with a pop up as I deemed in unnecessary for the pause menu to cover the whole screen. 
+
+### Tree Tops HUD Game Over
+
+![Tree Tops - HUD Game Over](https://user-images.githubusercontent.com/84743361/156874770-7e0d98d0-d694-4a1f-8332-8b57144d78a4.png)
+
+
+
