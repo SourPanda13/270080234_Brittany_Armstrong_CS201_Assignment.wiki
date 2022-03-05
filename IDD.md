@@ -37,13 +37,15 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 > * > CPU: Intel Core i3
 > * > GPU: Nvidia GeForce GTX 260
 > * > Memory: 2GB
-* Primary Programming Language: C++
+* Primary Programming Language: C#
 * Teams Size: 1
-* Project Methodology: Agile
+* Project Methodology: Agile Methodology, Unity Framework
 * Budget: $0.00
 * Software Supported: 
 * Target Audience: 
 
 # Gameplay Overview
 * Core Functionality/Mechanisms 
+> * > Feature Name
+> * > * > Short description about what the mechanism does 
 
