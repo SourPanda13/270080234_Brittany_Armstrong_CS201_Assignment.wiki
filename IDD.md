@@ -58,8 +58,12 @@ I created 4 wireframes, each representing a crucial page of the game. I wanted t
 
 * Tree Tops Main Menu
 ![Tree Tops UI - Main Menu](https://user-images.githubusercontent.com/84743361/156871096-52516252-a8c9-4bd9-b920-78c8bb744ccd.png)
+
 I decided to go for a common display as this allows users to have a sense of familiarity and understanding of what to do. This layout allows the player to view the title of the game, continue a previous game if they have played previously, start a new game, exit the game and lastly open the settings menu. In the background a simulation of the game will play allowing players to seamlessly start the game. 
 
 * Tree Tops Settings  
 ![Tree Tops UI - Settings](https://user-images.githubusercontent.com/84743361/156871319-3c6cd773-8673-4e12-ae36-f59c3faf40c5.png)
+
+I decided to go with another common display by having the settings menu as a pop up.
+
 
