@@ -22,6 +22,7 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 * Avoiding/dodging obstacles
 * Reaching the end goal
 
+* #Target Aduience
 * The main target demographic would be young children (10+). This game was created with the intention of teaching the younger generations about deforestation through the point of view of a squirrel. Its a fun way to have them learn about a difficult topic. I also chose to target this demographic as they have short attention spans, therefore using easy gameplay and quick levels allows me to keep them involved all while they learn. 
 
 * First of its kind using this theme and style. 
