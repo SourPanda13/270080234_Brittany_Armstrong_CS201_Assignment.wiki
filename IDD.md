@@ -41,7 +41,7 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 * Teams Size: 1
 * Project Methodology: 
 > * Methodology: Agile Methodology
-> * Framework: Trello
+> * Framework: Trello [Trello Board](https://trello.com/invite/b/f80E9NsO/0d34e7bacae9035ed3d8440ee9fea615/201-assignment))
 * Budget: $0.00
 * Software Supported: 
 > * List of supported software, frameworks, tools and services used
@@ -54,6 +54,6 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 
 # UI
 ![Tree Tops UI](https://user-images.githubusercontent.com/84743361/156870469-55cd5e84-cbc5-4823-87d3-b0c88565db20.png)
-
+I created 4 wireframes, each representing a crucial page of the game. I wanted to make the UI minimalistic with most concentration and focus going towards the gameplay. I have placed relevant information in areas that are commonly used, such as having the lives count on the top left of the screen. 
 
 
