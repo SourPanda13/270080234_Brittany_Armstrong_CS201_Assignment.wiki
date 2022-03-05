@@ -17,7 +17,6 @@ In this game you play as Squirt the squirrel running up a tree trunk collecting 
 
 I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there weren't many games that drew the players attention to real world problems, therefore I wanted to try create a game that made the player aware of these issues, such as deforestation. I decided to create this game as I have a strong passion for the environment. I also think it is important for younger and future generations to learn about it too, this is also a fun way to learn about deforestation.
 
-
 * ## Unique Selling Point
 * Collecting acorns
 * Avoiding/dodging obstacles
@@ -37,10 +36,10 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 > * > RAM: 1GB
 > * > CPU: Intel Core i3
 > * > GPU: Nvidia GeForce GTX 260
-* Primary Programming Language: 
-* Teams Size: 
-* Project Methodology: 
-* Budget: 
+* Primary Programming Language: C++
+* Teams Size: 1
+* Project Methodology: Agile
+* Budget: $0.00
 * Software Supported: 
 * Target Audience: 
 
