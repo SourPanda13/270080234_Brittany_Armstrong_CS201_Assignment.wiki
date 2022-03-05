@@ -13,7 +13,7 @@ Make a fun goal driven yet relaxing game for all ages that allows you to pass th
 * ## High Concept
 Ever been bored? Been in the mood to do something but don't know what to do? Well this application is perfect for you! Given that most people have a short attention span, we use that to our advantage and give these people an escape from their reality by providing a simple but effective way to distract them through addictive gameplay. 
 
-In this game you play as Squirt the squirrel running up a tree trunk collecting as many acorns as you can while dodging tree branches and birds. Your aim is to collect enough acorns to move onto the next tree before the current tree gets cut down because of deforestation. 
+In this game you play as Squirt. A young squirrel running up a tree trunk collecting as many acorns as you can while dodging tree branches and birds. Your aim is to collect enough acorns to move onto the next tree before the current tree gets cut down because of deforestation. 
 
 I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there weren't many games that drew the players attention to real world problems, therefore I wanted to try create a game that made the player aware of these issues, such as deforestation. I decided to create this game as I have a strong passion for the environment. I also think it is important for younger and future generations to learn about it too, this is also a fun way to learn about deforestation.
 
