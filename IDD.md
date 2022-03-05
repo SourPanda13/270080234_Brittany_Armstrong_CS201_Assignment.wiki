@@ -2,9 +2,9 @@ Welcome to the 270080234_Brittany_Armstrong_CS201_Assignment_1_Proposal wiki!
 
 # Cover Page & Table of Contents
 * ## Project Name
-### Tree Tops
+Tree Tops
 * ## Developers Name
-### Brittany Armstrong
+Brittany Armstrong
 * ## Reference Cover Image 
 
 # Executive Summary
