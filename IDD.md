@@ -44,7 +44,8 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 > * Framework: Trello [Trello Board](https://trello.com/invite/b/f80E9NsO/0d34e7bacae9035ed3d8440ee9fea615/201-assignment)
 * Budget: $0.00
 * Software Supported: 
-> * List of supported software, frameworks, tools and services used
+> * Unity
+> * Visual Studio
 * Target Audience: This game was created with the intention of teaching the younger generations about deforestation through the point of view of a squirrel. Its a fun way to have them learn about a difficult topic. I also chose to target this demographic as they have short attention spans, therefore using easy gameplay and quick levels allows me to keep them involved all while they learn. 
 
 # Gameplay Overview
@@ -55,6 +56,7 @@ This will allow players to move right when pressed
 * 3 Lives
 The player begins each round with 3 lives. They will lose a life if the run into a branch or bird. If the player loses all 3 lives and doesn't complete the level they fail and must restart the level.
 * Time Limit
+The player must complete the level within the given time frame. 
 
 
 # UI
@@ -90,5 +92,5 @@ I once again opted for a pop up menu for the paused screen. The screen allows th
 
 ![Tree Tops UI - Copy](https://user-images.githubusercontent.com/84743361/156875059-eea6e4f6-10a1-4cda-beaf-ebde63b0ab0b.png)
 
-
+I opted for a pop up on this screen as it a very common practice to use it for a game over message. It is also minimalistic and fits the theme to keep consistency. 
 
