@@ -32,10 +32,11 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 * Alpha due: 09.03.2022
 * Engine: Unity
 * Target Platforms: 
-> * > Platform: Windows 7 or later
-> * > RAM: 1GB
+> * > Platform: Windows (7 or later recommended)
+> * > RAM: 2GB
 > * > CPU: Intel Core i3
 > * > GPU: Nvidia GeForce GTX 260
+> * > Memory: 2GB
 * Primary Programming Language: C++
 * Teams Size: 1
 * Project Methodology: Agile
