@@ -54,18 +54,29 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 
 # UI
 ![Tree Tops UI](https://user-images.githubusercontent.com/84743361/156870469-55cd5e84-cbc5-4823-87d3-b0c88565db20.png)
-I created 4 wireframes, each representing a crucial page of the game. I wanted to make the UI minimalistic with most concentration and focus going towards the gameplay. I have placed relevant information in areas that are commonly used, such as having the lives count on the top left of the screen. 
 
-* Tree Tops Main Menu
+I created 4 wireframes, each representing a crucial page of the game. I wanted to make the UI minimalistic with most concentration going towards the gameplay. I have placed relevant information in areas that are commonly used, such as having the lives count on the top left of the screen. 
+
+### Tree Tops Main Menu
 
 ![Tree Tops UI - Main Menu](https://user-images.githubusercontent.com/84743361/156871096-52516252-a8c9-4bd9-b920-78c8bb744ccd.png)
 
 I decided to go for a common display as this allows users to have a sense of familiarity and understanding of what to do. This layout allows the player to view the title of the game, continue a previous game if they have played previously, start a new game, exit the game and lastly open the settings menu. In the background a simulation of the game will play allowing players to seamlessly start the game. 
 
-* Tree Tops Settings  
+### Tree Tops Settings  
 
 ![Tree Tops UI - Settings](https://user-images.githubusercontent.com/84743361/156871319-3c6cd773-8673-4e12-ae36-f59c3faf40c5.png)
 
-I decided to go with another common display by having the settings menu as a pop up.
+I decided to go with another common display by having the settings menu as a pop up. In this pop up players can adjust or mute the sound and change their resolution. They can also apply or cancel these changes. 
 
+### Tree Tops HUD
 
+![Tree Tops - HUD](https://user-images.githubusercontent.com/84743361/156872138-97883a90-7009-48f2-985e-9569d51fa6cb.png)
+
+I focused on making this screen as simple as possible as I wanted the main focus to be on the gameplay, therefore I only placed the necessities on the screen which are the lives count, the players progress bar and countdown, and the collectables counter. I kept the minimalistic theme to avoid distractions. 
+
+### Tree Tops HUD Paused
+
+![Tree Tops - HUD Paused](https://user-images.githubusercontent.com/84743361/156872385-7536bce2-7ea3-4064-93b9-4b4e2628d995.png)
+
+I once again opted for a pop up menu for the paused screen. The screen allows the player to continue, restart the level, and lastly exit the level. I decided to go with a pop up as I deemed in unnecessary for the pause menu to cover the whole screen. 
