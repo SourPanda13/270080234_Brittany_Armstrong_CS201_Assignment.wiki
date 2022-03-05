@@ -26,7 +26,7 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 
 # Project Parameters
 * Constraints
-* Project duration: 24.02.2022 - 09.03.2022
+* Project duration: 24.02.2022 - 15.04.2022
 * Alpha due: 09.03.2022
 * Engine: 
 > * Game Engine: Unity
@@ -41,9 +41,10 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 * Teams Size: 1
 * Project Methodology: 
 > * Methodology: Agile Methodology
-> * Framework: Trello/Unity
+> * Framework: Trello
 * Budget: $0.00
 * Software Supported: 
+> * List of supported software, frameworks, tools and services used
 * Target Audience: This game was created with the intention of teaching the younger generations about deforestation through the point of view of a squirrel. Its a fun way to have them learn about a difficult topic. I also chose to target this demographic as they have short attention spans, therefore using easy gameplay and quick levels allows me to keep them involved all while they learn. 
 
 # Gameplay Overview
@@ -51,3 +52,4 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 > * > Feature Name
 > * > * > Short description about what the mechanism does 
 
+# UI
