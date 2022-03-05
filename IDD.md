@@ -21,7 +21,7 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 * Collecting acorns
 * Avoiding/dodging obstacles
 * Reaching the end goal
-* The main target demographic would be young children (10+). 
+* Target demographic: Young children (10+). 
 * First of its kind using this theme and style. 
 
 # Project Parameters
