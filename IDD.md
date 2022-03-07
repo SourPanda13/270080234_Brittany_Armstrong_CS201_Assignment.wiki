@@ -5,7 +5,9 @@ Welcome to the 270080234_Brittany_Armstrong_CS201_Assignment wiki!
 Tree Tops
 * ## Developers Name
 Brittany Armstrong
-* ## Reference Cover Image 
+
+![Squirrel Unsplash](https://user-images.githubusercontent.com/84743361/156974109-0933dcd5-f838-4efb-b162-d7ccf66f20b1.jpg)
+
 
 # Executive Summary
 * ## Mission Statement
