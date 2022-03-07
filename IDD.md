@@ -95,3 +95,5 @@ I once again opted for a pop up menu for the paused screen. The screen allows th
 
 I opted for a pop up on this screen as it a very common practice to use it for a game over message. It is also minimalistic and fits the theme to keep consistency. 
 
+# References
+Kittus, K. (n.d.). [Stock Photograph]. Unsplash. https://unsplash.com/photos/qyt0cPByJjs
