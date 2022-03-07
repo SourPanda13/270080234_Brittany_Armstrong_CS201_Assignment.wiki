@@ -8,10 +8,6 @@ Brittany Armstrong
 
 ![Squirrel Unsplash](https://user-images.githubusercontent.com/84743361/156974109-0933dcd5-f838-4efb-b162-d7ccf66f20b1.jpg)
 
-![Squirrel](https://images.unsplash.com/photo-1518770352423-dce09a3d3307?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80)
-
-
-
 # Executive Summary
 * ## Mission Statement
 Make a fun goal driven yet relaxing game for all ages that allows you to pass the time mindlessly.
