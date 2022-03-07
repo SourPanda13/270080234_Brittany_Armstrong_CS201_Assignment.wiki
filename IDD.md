@@ -42,7 +42,7 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 * Teams Size: 1
 * Project Methodology: 
 > * Methodology: Agile Methodology
-> * Framework: Trello [Trello Board](https://trello.com/invite/b/f80E9NsO/0d34e7bacae9035ed3d8440ee9fea615/201-assignment)
+> * Framework: [Trello Board](https://trello.com/invite/b/f80E9NsO/0d34e7bacae9035ed3d8440ee9fea615/201-assignment)
 * Budget: $0.00
 * Software Supported: 
 > * Unity
