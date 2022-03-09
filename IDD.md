@@ -16,7 +16,7 @@ Ever been bored? Been in the mood to do something but don't know what to do? Wel
 
 In this game you play as Squirt. A young squirrel running up a tree trunk collecting as many acorns as you can while dodging tree branches and birds. Your aim is to collect enough acorns to move onto the next tree before the current tree gets cut down because of deforestation. 
 
-I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there weren't many games that drew the players attention to real world problems, therefore I wanted to try create a game that made the player aware of these issues, such as deforestation. I decided to create this game as I have a strong passion for the environment. I also think it is important for younger and future generations to learn about it too, this is also a fun way to learn about deforestation.
+I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there weren't many games that drew the players attention to real world problems, therefore I wanted to try create a game that made the player aware of these issues, such as deforestation. I decided to create this game as I have a strong passion for the environment. I also think it is important for younger and future generations to learn about it too, this is also a fun way to learn about deforestation. The game will teach younger generations about deforestation by not only the visuals but also some in game messages. Ideally the user will be able to see the past levels as tree stumps symbolizing deforestation.  
 
 * ## Unique Selling Point
 * Collecting acorns
@@ -58,6 +58,8 @@ This will allow players to move right when pressed
 The player begins each round with 3 lives. They will lose a life if the run into a branch or bird. If the player loses all 3 lives and doesn't complete the level they fail and must restart the level.
 * Time Limit
 The player must complete the level within the given time frame. 
+* Collecting acorns
+The player must collect a minimum number of acorns in order to pass the level. The number of acorns will increase with each level.
 
 
 # UI
