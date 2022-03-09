@@ -51,14 +51,19 @@ I took gameplay inspiration from Subway Surfers and Temple Run. I noticed there 
 
 # Gameplay Overview
 * Left Arrow
+
 This will allow players to move left when pressed
 * Right Arrow
+
 This will allow players to move right when pressed
 * 3 Lives
+
 The player begins each round with 3 lives. They will lose a life if the run into a branch or bird. If the player loses all 3 lives and doesn't complete the level they fail and must restart the level.
 * Time Limit
+
 The player must complete the level within the given time frame. 
-* Collecting acorns
+* Collecting Acorns
+
 The player must collect a minimum number of acorns in order to pass the level. The number of acorns will increase with each level.
 
 
