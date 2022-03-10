@@ -1,6 +1,6 @@
 Welcome to the 270080234_Brittany_Armstrong_CS201_Assignment wiki!
 
-# Cover Page & Table of Contents
+# Technical Design for Software Proposal
 * ## Project Name
 Tree Tops
 * ## Developers Name
