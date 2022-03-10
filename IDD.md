@@ -59,12 +59,17 @@ This will allow players to move right when pressed
 * 3 Lives
 
 The player begins each round with 3 lives. They will lose a life if the run into a branch or bird. If the player loses all 3 lives and doesn't complete the level they fail and must restart the level.
+* Tree Top (End Goal)
+
+The player must reach this point in order to complete the level.
 * Time Limit
 
 The player must complete the level within the given time frame. 
 * Collecting Acorns
 
 The player must collect a minimum number of acorns in order to pass the level. The number of acorns will increase with each level.
+
+In order for the player to move onto the next tree level, they must collect a minimum number of acorns within the time limit and also reach the top of the tree to complete the level.
 
 
 # UI
