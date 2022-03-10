@@ -69,7 +69,7 @@ The player must complete the level within the given time frame.
 
 The player must collect a minimum number of acorns in order to pass the level. The number of acorns will increase with each level.
 
-In order for the player to move onto the next tree level, they must collect a minimum number of acorns within the time limit and also reach the top of the tree to complete the level.
+In order for the player to move onto the next tree level, they must collect a minimum number of acorns within the time limit and also reach the tree top to complete the level.
 
 
 # UI
